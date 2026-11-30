@@ -4,7 +4,7 @@
 
 The ONE is a multi-agent AI platform designed to handle different types of user requests through specialized AI agents for **web search, document retrieval, and code generation**.
 
-The platform uses a dedicated router agent to analyze incoming queries and dynamically delegate them to the most appropriate specialized agent. It combines **LangGraph, LangChain, RAG, Qdrant, Redis, Docker, and AWS** to provide a scalable and context-aware AI workflow.
+The platform primarily uses a dedicated router agent to analyze incoming queries and dynamically delegate them to the most appropriate specialized agent. It combines **LangGraph, LangChain, RAG, Qdrant, Redis, Docker, and AWS** to provide a scalable and context-aware AI workflow.
 
 ## Overview
 
